@@ -8,7 +8,7 @@ License: GPLv2 or later
 
 A Gutenberg Table of Contents block that builds itself from the headings on the page, plus a sticky Table of Contents sidebar widget.
 
-== Description ==
+## Description
 
 **Gutenberg block** - "Modern Table of Content" (Widgets category). Insert it once per post.
 * Auto-detects Heading blocks (and Rank Math FAQ / HowTo blocks). Rename, hide or re-link any entry from the editor.
