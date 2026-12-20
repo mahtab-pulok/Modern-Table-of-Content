@@ -1,4 +1,5 @@
 === Modern Table of Content ===
+
 Requires at least: 6.3
 Tested up to: 6.8
 Requires PHP: 7.4
