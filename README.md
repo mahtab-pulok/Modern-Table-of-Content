@@ -27,52 +27,52 @@ A Gutenberg Table of Contents block that builds itself from the headings on the 
 
 ## Changelog
 
-### = 1.5.2 =
+#### 1.5.2
 * Fixed: the description texts on the Responsive Condition tabs were cut off at 640px and left the right side empty. They now use the full width of the settings box.
 
-### = 1.5.1 =
+#### 1.5.1 
 * Fixed: the five settings tabs now always stay on one row. The settings container is wider (1100px), and on screens too narrow for all tabs the row scrolls sideways instead of wrapping.
 
-### = 1.5.0 =
+#### 1.5.0 
 * New: "Info" tab with the plugin's core features and important notes. It has no settings, so the Reset / Save buttons are hidden there.
 
-### = 1.4.0 =
+#### 1.4.0 
 * New: "Switch by Sidebar Breakpoint" (Sidebar Widget Responsive Condition tab). At the Sidebar Collapse Width and below the Gutenberg block is shown and the sidebar widget hidden; above it the widget is shown and the block hidden. Off by default. While on, the Mobile / Tablet / Desktop switches of both Responsive Condition tabs are ignored.
 
-### = 1.3.1 =
+#### 1.3.1 
 * Changed: Gutenberg Block Responsive Condition now defaults to Mobile Only + Tablet Only on, Desktop Only off.
 * Changed: Sidebar Widget Responsive Condition now defaults to Desktop Only on, Mobile Only + Tablet Only off.
 * Existing sites keep the values they already saved; use "Reset Options" to apply the new defaults.
 
-### = 1.3.0 =
+#### 1.3.0 
 * New: "Modern Table of Content" sidebar widget (sticky outline, scrollspy, collapsible H3 groups).
 * New: settings tabs "Sidebar Widget Settings" and "Sidebar Widget Responsive Condition".
 * Changed: tabs renamed to "Gutenberg Block Settings" (was General) and "Gutenberg Block Responsive Condition" (was Responsive Condition).
 * The widget design no longer hides itself below 922px; use the Sidebar Widget Responsive Condition tab instead.
 
-### = 1.2.2 =
+#### 1.2.2 
 * Changed: Responsive Condition layout - one row per device (Mobile, Tablet, Desktop) stacked top to bottom; each row shows the label, the switch and the width box(es) on one line and wraps on small screens.
 
-### = 1.2.1 =
+#### 1.2.1 
 * Changed: Responsive Condition - Mobile, Tablet and Desktop are now laid out side by side and wrap on small screens.
 * Changed: Mobile Only, Tablet Only and Desktop Only are all on by default (block shown on every screen size).
 * Changed: with all three switched off the block is now hidden on every screen size (previously it was shown everywhere).
 
-### = 1.2.0 =
+#### 1.2.0 
 * New: Settings tab "Responsive Condition" with Mobile Only, Tablet Only and Desktop Only switches (any combination; all off = shown everywhere).
 * New: editable breakpoints - mobile maximum width (767), tablet minimum/maximum width (768 / 1024), desktop minimum width (1025).
 * Removed: the fixed rule that hid the block at 922px and wider.
 * Settings page is now split into "General" and "Responsive Condition" tabs.
 
-### = 1.1.1 =
+#### 1.1.1 
 * Fixed: TOC links still showed an underline (normal, tap/focus and hover states) on themes that style links with higher specificity.
 
-### = 1.1.0 =
+#### 1.1.0 
 * New: "Sticky Table of Content" on/off setting (default on).
 * New: "Sticky Top Margin" setting, shown when sticky is on (default 70px).
 * Changed: TOC links no longer show an underline on hover.
 * Changed: Exclude Headings now defaults to H4, H5 and H6.
 * Added plugin author.
 
-### = 1.0.0 =
+#### 1.0.0 
 * First release.
